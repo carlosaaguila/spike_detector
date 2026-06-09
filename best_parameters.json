@@ -1,0 +1,14 @@
+{
+  "description": "Spike detector parameters optimized for low-frequency stimulation (LFS) iEEG recordings. Tuned via grid search against expert annotations across pre-/during-/post-stimulation periods.",
+  "parameters": {
+    "tmul": 23.0,
+    "absthresh": 150.0,
+    "sur_time": 50.0,
+    "too_high_abs": 2000.0
+  },
+  "validation_performance": {
+    "pre_stim": {"precision": 0.736, "recall": 0.732, "f1": 0.730},
+    "during_stim": {"precision": 0.770, "recall": 0.663, "f1": 0.685},
+    "post_stim": {"precision": 0.760, "recall": 0.734, "f1": 0.741}
+  }
+}

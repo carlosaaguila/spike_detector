@@ -1,0 +1,29 @@
+# Credentials (never commit ieeg.org passwords / login files)
+*.bin
+ieeg_password*
+*password*.txt
+.env
+
+# Outputs
+spike_output/
+spike_output_morphology/
+*.csv
+*.pickle
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
